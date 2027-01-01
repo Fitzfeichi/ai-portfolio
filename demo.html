@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>轻应用共创计划 · MiniMax Code｜独立模拟作品</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;color:#12233d;font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit;color:inherit}button,a.btn{cursor:pointer;transition:.18s}button{border:none;background:none;padding:0}button:hover,.btn:hover{filter:brightness(.95);transform:translateY(-1px)}:focus-visible{outline:3px solid #f99435;outline-offset:3px}h1,h2,h3,p{margin:0}h2{font-size:30px;letter-spacing:-1px}h3{font-size:19px}small,.hint{font-size:13px;color:#576983}section{padding:52px 0}.wrap{width:min(1120px,88%);margin:auto}header{background:radial-gradient(ellipse at 73% 116%,#aae6ff 0%,transparent 51%),linear-gradient(118deg,#1163e5 0%,#268af6 53%,#53bcff 100%);color:white;overflow:hidden}nav,.row,.actions,.brand,.tabs,.btn{display:flex;align-items:center}nav,.row{justify-content:space-between;gap:18px}nav{height:78px;position:relative;z-index:2}nav a:not(.brand){font-size:15px}nav a:hover{text-decoration:underline}nav .actions{gap:32px}.brand{font:bold 23px Arial;letter-spacing:-1px;gap:7px}.brand b{font:bold 24px Georgia;margin-left:-3px}.brand svg{width:32px}.badge{border:1px solid #ffffff69;border-radius:24px;background:#ffffff15;padding:5px 14px;font-size:13px}.hero{position:relative;padding:52px 0 73px}.hero article{position:relative;z-index:1;width:58%}.eyebrow{font:bold 13px Arial;letter-spacing:2.2px;display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:23px;height:2px;background:currentColor}h1{font-size:clamp(40px,5vw,72px);letter-spacing:-.055em;line-height:1.25;margin:18px 0}.hero p{font-size:18px;line-height:1.8}.prizes{display:flex;gap:20px;align-items:baseline;margin:23px 0}.prizes b{font:700 32px Arial;letter-spacing:-1px}.prizes span+span{border-left:1px solid #ffffff68;padding-left:20px}.actions{gap:12px;flex-wrap:wrap}.btn{display:inline-flex;justify-content:center;gap:14px;font-size:15px;line-height:1.4;font-weight:600;border-radius:28px;padding:14px 23px;background:#1469e7;color:white}.hero .btn{background:white;color:#115fd7;font-size:16px;padding:15px 25px}.hero .second{color:white;background:#ffffff13;border:1px solid #ffffff98}.art{position:absolute;right:-6%;width:60%;height:122%;top:-12%;pointer-events:none}.bar{border-bottom:1px solid #e1e9f5}.steps{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:24px 0}.steps div{display:flex;align-items:center;gap:13px}.steps i{font:italic bold 28px Georgia;color:#277bea}.steps strong{font-size:15px}.steps small{display:block;font-size:12px}.steps em{height:1px;flex:1;max-width:130px;background:#dae5f4;position:relative}.steps em:after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid #aac2dc;border-right:1px solid #aac2dc;transform:rotate(45deg)}
+.search{display:flex;align-items:center;gap:10px;border:1px solid #bfcee5;box-shadow:0 2px 6px #173b7308;border-radius:28px;padding:5px 6px 5px 17px;width:54%;background:white}.search:focus-within{border-color:#3486f7;box-shadow:0 0 0 3px #1469e714}.search input{border:0;outline:none;flex:1;min-width:0;font-size:15px}.search svg{width:21px;color:#627895}.search .btn{padding:10px 21px}.tabs{gap:8px;flex-wrap:wrap;margin:22px 0}.tabs button,.chip{padding:6px 16px;border-radius:30px;color:#455874;background:#f3f6fb;font-size:14px}.tabs button[aria-pressed=true]{background:#172b47;color:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #dde6ef;border-radius:20px;text-align:left;overflow:hidden;background:white;box-shadow:0 5px 14px #1d457005}.card:hover{transform:translateY(-4px);filter:none;box-shadow:0 12px 28px #1d45701a}.preview{display:block;width:100%}.card article{padding:17px 20px 20px}.card .row span{font-size:21px;color:#2376df}.card p,.desc{color:#52647d;font-size:14px;margin:6px 0 12px}.tag{font-size:12px;font-weight:500;color:#52647d}.link{color:#1062ce;font-weight:500;font-size:14px}.result:not(:empty){background:#f3f8ff;border-radius:16px;padding:18px;margin-bottom:20px}.grey{background:#f5f8fd}.awards{margin:24px 0}.awards article{border-radius:18px;padding:24px;background:white;border:1px solid #e1e9f5}.amount{font:700 32px Arial;color:#1262d6;margin:12px 0}.awards p,details p,li{font-size:15px;color:#455874}details{border-bottom:1px solid #e1e9f5;padding:18px 0}summary{cursor:pointer;font-weight:bold}details p{margin:12px 0;max-width:880px}.foot{padding:24px 0;border-top:1px solid #e1e9f5;font-size:13px;color:#51617a}
+dialog{padding:0;border:0;border-radius:24px;width:min(560px,94%);max-height:90dvh;color:inherit;box-shadow:0 22px 80px #00143130}dialog::backdrop{background:#081e47a0;backdrop-filter:blur(5px)}body:has(dialog[open]){overflow:hidden}.top{padding:22px 28px 14px;position:sticky;top:0;background:white;z-index:3;border-bottom:1px solid #e1e9f5}.top h2{font-size:22px}.close{font:25px Arial;width:34px;height:34px;background:#f1f5fa;border-radius:50%}#panel{padding:22px 28px 30px}#panel p{font-size:15px;margin:0 0 14px}#panel .hint{font-size:13px}#panel .actions{margin-top:18px}#panel label{display:block;font-weight:600;font-size:14px;margin:14px 0 5px}#panel input:not([type=checkbox]),textarea,select{padding:10px 13px;border-radius:10px;border:1px solid #cdd8ea;font-size:15px;display:block;width:100%;background:white}textarea{resize:vertical;min-height:80px}#panel .check{font-weight:400}input[type=checkbox]{width:16px;height:16px;vertical-align:middle;accent-color:#1169eb}.soft{color:#155dc6;background:#eaf3ff}.sheet{padding:15px 18px;background:#f3f8ff;border-radius:14px;margin:15px 0;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.sheet b{display:block;margin-bottom:6px}ul{padding-left:20px}.muted{font-size:13px;color:#5c708a;margin-top:16px}.marks{font-size:13px;color:#1476d4}.strip{margin-top:24px;padding:22px;background:#eff7ff;border-radius:16px}
+@media(max-width:850px){nav .actions{gap:16px}.wrap{width:92%}.grid{grid-template-columns:repeat(2,1fr)}.art{right:-9%}.hero p{font-size:16px}.steps em{max-width:30px}.steps div{gap:6px}.hero{padding:34px 0 50px}.steps i{font-size:22px}.search{width:58%}}
+@media(max-width:680px){nav .actions{display:none}nav{height:62px}.brand,.brand b{font-size:20px}.brand svg{width:26px}.badge{font-size:12px;padding:4px 9px}.wrap{width:89%}.hero{padding:26px 0 0}.hero article{width:100%}h1{font-size:clamp(32px,9.8vw,50px);margin:14px 0 10px}.hero p{font-size:15px}.prizes{gap:12px;font-size:14px;margin:14px 0}.prizes b{font-size:26px}.prizes span+span{padding-left:12px}.hero .btn{font-size:14px;padding:12px 17px;gap:7px}.art{position:relative;display:block;width:100%;height:218px;right:auto;top:auto;margin:0 auto}.steps{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 0}.steps em{display:none}.steps i{font-size:21px}.steps div{gap:10px}.steps strong{font-size:14px}.steps small{font-size:11px}.grid{grid-template-columns:1fr;gap:16px}.stack{align-items:flex-start;flex-direction:column;gap:12px}.search{width:100%}.search input{font-size:14px}.search .btn{padding:9px 15px}.tabs{gap:5px}.tabs button{font-size:13px;padding:5px 10px}section{padding:34px 0}h2{font-size:25px}.top,#panel{padding:16px 19px}.foot{font-size:12px}}
+.shortcuts{display:none}
+#rules>p{margin:10px 0;color:#455874;font-size:15px}
+#entry [hidden]{display:none}
+#box{scroll-padding-top:84px}
+#panel .actions button{min-height:44px}
+@media(max-width:680px){
+  .shortcuts{display:flex;gap:22px;margin:6px 0 2px}
+  .shortcuts a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+  .shortcuts a:after{content:"↓";font-weight:400}
+  .art{height:190px}
+  #panel input:not([type=checkbox]),#panel textarea,#panel select,.search input{font-size:16px}
+  .stack>.link{margin:-12px 0 10px}
+  .top h2{font-size:19px}.close{flex:none}
+}
+@media(max-width:360px){
+  .top h2{font-size:17px}.top{gap:8px}.hero p{font-size:14px}
+  .prizes{gap:8px;font-size:13px}.prizes b{font-size:22px}.prizes span+span{padding-left:8px}
+  .hero .btn{padding:12px 13px}.hero .actions{gap:8px}
+  .brand,.brand b{font-size:17px}.brand{gap:5px}nav{gap:6px}.badge{padding:4px 6px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<header id="home"><div class="wrap">
+<nav><a class="brand" href="#home"><svg viewBox="0 0 32 32" stroke="white" stroke-width="3.2" stroke-linecap="round"><path d="M2 13v6m5-11v16m6-20v24m6-21v18m6-15v12m5-9v6"/></svg>MiniMax<b>Code</b></a>
+<div class="actions"><a href="#apps">探索作品</a><a href="#awards">奖项设置</a><a href="#rules">活动规则</a><a href="#publish">结果公示</a></div><span class="badge">独立作品 · 模拟活动</span></nav>
+<div class="hero"><article><div class="eyebrow">MINI APP CHALLENGE　/　01</div>
+<h1>轻应用共创计划</h1>
+<p>把常用的小工具，分享给需要它的人。<br>旧作也能参加，欢迎带着任务来体验。</p>
+<div class="prizes"><span><b>¥5,000</b> 现金奖池</span><span><b>10</b> 张 Go 月卡</span></div>
+<div class="actions"><button class="btn" onclick="submitApp()">提交轻应用 <span>↗</span></button><a class="btn second" href="#apps">探索作品 <span>↓</span></a></div>
+<div class="shortcuts"><a href="#rules">参与条件</a><a href="#awards">奖项设置</a></div></article>
+<svg class="art" viewBox="0 0 650 500" aria-hidden="true">
+<defs>
+<linearGradient id="glass" x2="0.9" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#9fddff"/><stop offset="1" stop-color="#e8faff"/></linearGradient>
+<linearGradient id="face" x2="1" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#d4ecff"/></linearGradient>
+<linearGradient id="blue" x2=".9" y2="1"><stop stop-color="#48cfff"/><stop offset="1" stop-color="#1255ef"/></linearGradient>
+<linearGradient id="orange" x2="1" y2="1"><stop stop-color="#ffdb72"/><stop offset="1" stop-color="#ff8140"/></linearGradient>
+<linearGradient id="mint" x2="1" y2="1"><stop stop-color="#83ffe5"/><stop offset="1" stop-color="#00afa6"/></linearGradient>
+<linearGradient id="iris" x2=".6" y2="1"><stop stop-color="#bfadff"/><stop offset="1" stop-color="#7356ee"/></linearGradient>
+<filter id="shadow" x="-80%" y="-80%" width="260%" height="280%"><feDropShadow dx="2" dy="20" stdDeviation="15" flood-color="#0847ab" flood-opacity=".36"/></filter>
+<path id="star" d="M0 -20Q3 -2 18 0Q3 2 0 20Q-3 2 -18 0Q-3 -2 0 -20" fill="white"/>
+<g id="tile"><rect x="-140" y="-140" width="280" height="280" rx="56"/></g>
+<g id="plane"><path d="M-32 -18L34 -15L-21 24L-14 1Z" fill="white"/><path d="M-14 1L34 -15L-6 9L-21 24Z" fill="#91c5ff"/><path d="M-6 9L-21 24L0 14Z" fill="#427ef0"/></g>
+</defs>
+<g fill="none" stroke="white" opacity=".52"><ellipse cx="345" cy="249" rx="287" ry="110" transform="rotate(-17 345 249)" stroke-dasharray="5 7"/><ellipse cx="352" cy="254" rx="263" ry="174" transform="rotate(22 352 254)" opacity=".36"/></g>
+<g filter="url(#shadow)">
+<g transform="translate(351 327) scale(1 .53) rotate(35)" stroke="#d9f7ff" stroke-width="2"><use href="#tile" fill="#096def" opacity=".58"/></g>
+<g transform="translate(351 286) scale(1 .53) rotate(35)" stroke="#ecfcff" stroke-width="2"><use href="#tile" fill="url(#glass)" opacity=".7"/></g>
+<g transform="translate(351 254) scale(1 .53) rotate(35)"><use href="#tile" fill="#87c6ff" stroke="#c8eaff" stroke-width="2"/></g>
+<g transform="translate(351 238) scale(1 .53) rotate(35)"><use href="#tile" fill="url(#face)" stroke="white" stroke-width="4"/></g>
+<g transform="translate(351 210) scale(1 .53) rotate(35)">
+<rect x="-100" y="-95" width="104" height="104" rx="26" fill="#2072ea"/><rect x="-106" y="-103" width="104" height="104" rx="26" fill="#2072ea"/><rect x="-111" y="-111" width="104" height="104" rx="26" fill="url(#blue)" stroke="#ffffff80" stroke-width="2"/><rect x="17" y="-95" width="104" height="104" rx="26" fill="#e5963d"/><rect x="11" y="-103" width="104" height="104" rx="26" fill="#e5963d"/><rect x="6" y="-111" width="104" height="104" rx="26" fill="url(#orange)" stroke="#ffffff80" stroke-width="2"/><rect x="-100" y="22" width="104" height="104" rx="26" fill="#00aba5"/><rect x="-106" y="14" width="104" height="104" rx="26" fill="#00aba5"/><rect x="-111" y="6" width="104" height="104" rx="26" fill="url(#mint)" stroke="#ffffff80" stroke-width="2"/><rect x="17" y="22" width="104" height="104" rx="26" fill="#6355d7"/><rect x="11" y="14" width="104" height="104" rx="26" fill="#6355d7"/><rect x="6" y="6" width="104" height="104" rx="26" fill="url(#iris)" stroke="#ffffff80" stroke-width="2"/>
+<g stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-80 -61h42m-21 -21v42"/><path d="M37 -52l13 13 31-39"/><path d="M-78 78V65m19 13V49m19 29V34"/></g><use href="#star" transform="translate(58 57) scale(1.65)"/></g>
+<g transform="translate(179 129) rotate(-13)"><rect width="102" height="83" x="-51" y="-39" rx="18" fill="#8ecbff"/><rect width="102" height="81" x="-51" y="-44" rx="18" fill="url(#face)"/><path d="M-32 -16h63M-32 0H7M-32 15H-6" stroke="#6fb2ff" stroke-width="7" stroke-linecap="round"/><circle cx="35" cy="29" r="25" fill="url(#mint)"/><path d="M24 29l8 8 14-17" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use href="#plane" transform="translate(495 93) rotate(-12) scale(1.4)"/>
+<g transform="translate(536 325) rotate(14)"><rect x="-43" y="-42" width="86" height="90" rx="24" fill="#ea8945"/><rect x="-43" y="-47" width="86" height="87" rx="24" fill="url(#orange)" stroke="#ffe6a9" stroke-width="2"/><path d="M-21 -17L-34 -4 -21 9M20 -17L33 -4 20 9M7 -24L-7 16" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<use href="#star" x="395" y="65"/><use href="#star" x="116" y="282"/><use href="#star" x="555" y="193"/><circle cx="209" cy="381" r="8" fill="#cefeff"/><circle cx="498" cy="410" r="4" fill="white"/><circle cx="277" cy="89" r="5" fill="white"/></svg>
+</div></div></header>
+<div class="bar"><div class="wrap steps">
+<div><i>01</i><strong>作品征集<small>第 01–14 天</small></strong></div><em></em><div><i>02</i><strong>集中体验<small>第 15–28 天</small></strong></div><em></em><div><i>03</i><strong>评审与核验<small>第 29–32 天</small></strong></div><em></em><div><i>04</i><strong>公示与揭晓<small>第 33–35 天</small></strong></div></div></div>
+<main><section class="wrap" id="apps"><div class="row stack"><h2>探索轻应用</h2>
+<form id="finder" class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="query" type="search" required maxlength="140" aria-label="描述你的需求" placeholder="试试“记录每天吃了什么”"><button class="btn">找工具</button></form></div>
+<div class="row stack"><div class="tabs" id="tabs"></div><button class="link" onclick="ideas()">试试用一句话找工具 ↗</button></div>
+<div class="result" id="match" aria-live="polite"></div><div class="grid" id="cards"></div>
+<p class="muted">本地概念演示 · 根据关键词匹配六款示例。所有示例均未开放安装，搜索内容不会上传。</p></section>
+<section id="awards" class="grey"><div class="wrap"><div class="row stack"><h2>奖项设置</h2><span>31 个现金席位 · 总计 ¥5,000</span></div>
+<div class="grid awards">
+<article><h3>官方精选 <small>／ 15 席</small></h3><div class="amount">¥3,200</div><p>最佳轻应用　1 名 × 1,000 元<br>优质轻应用　4 名 × 300 元<br>优秀轻应用　10 名 × 100 元</p></article>
+<article><h3>用户人气 <small>／ 6 席</small></h3><div class="amount">¥1,300</div><p>第 1 名　500 元<br>第 2–3 名　每人 250 元<br>第 4–6 名　每人 100 元</p></article>
+<article><h3>优秀体验官 <small>／ 10 席</small></h3><div class="amount">¥500</div><p>每人 50 元。试用一款作品，讲清任务、操作与实际结果。能帮助作者复现问题的反馈同样有机会获奖。</p></article></div>
+<p>另从未获现金奖的合格作者中抽取 10 位，每人一张 Go 月卡。<br><small>荣誉可兼得，现金只取最高档，空出的奖金按名次顺延。奖项均为模拟，月卡兑换条件待确认。</small></p></div></section>
+<section class="wrap" id="rules"><h2>活动规则</h2>
+<p><b>作者</b>　新老作品均可。第 1–14 天可先登记名称和需求，入围前补齐投稿材料，也可直接提交完整作品。</p>
+<p><b>体验者</b>　第 15–28 天选一款他人的作品，独立试用并反馈。遇到问题也能参加，无需投稿或公开发帖。</p>
+<details><summary>已有作品怎么参加？</summary><p>不限制制作日期。请提供能在 MiniMax Code 中独立运行的可分发版本、使用前后对照、安装步骤、脱敏示例、验收标准、权限与费用说明。去掉密钥、真实业务资料和私人路径，注明他人作品授权。重复换皮作品合并审核。无需发布个人社交媒体。</p></details><details><summary>官方如何评选？</summary><p>需求价值 30 分、功能完成度 25 分、易用与复用 20 分、创意体验 15 分、成本透明与合理性 10 分。两名评审独立打分，差距超过 15 分复核。均分至少 70 分，未达标可空缺。</p></details><details><summary>老作品会带着历史人气参赛吗？</summary><p>所有作品从第 15 天起统一展示两周，按场景轮换位置。只计统计期内成功完成核心任务的去重用户，每人每款一次，老用户重新完成也算。排除作者和异常流量。若无法统一统计，招募前明确改为核验体验回执，无法去重时暂停该奖。</p></details><details><summary>如何做一次有帮助的体验？</summary><p>进入作品详情，核对权限、费用和成功标准。尝试独立完成一次任务，说明预期与实际差异。无需上传私人材料，不能评价自己的作品获奖。活动后可自愿回访。</p></details><details><summary>可以同时获得多个奖项吗？</summary><p>保留全部荣誉，每人只领最高一笔现金，同额按精选、人气、体验官顺序领取。其他奖金按各自排名顺延。月卡仅面向未获现金的合格作者，每人限一张。</p></details>
+<div id="publish" class="strip"><h3>结果公示</h3><p class="desc">暂无真实评选结果。计划第 33 天公示拟获奖名单，第 33–34 天受理异议，第 35 天发布名单与精选合集。</p><button class="link" onclick="submitApp()">查看投稿清单 →</button></div></section></main>
+<footer class="wrap row stack foot"><span>个人求职作品 · 非 MiniMax 官方活动 · 页面不收集真实报名信息</span><a href="#home">回到顶部 ↑</a></footer>
+<dialog id="box" aria-labelledby="heading"><div class="row top"><h2 id="heading"></h2><button class="close" aria-label="关闭" onclick="box.close()">×</button></div><div id="panel"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),box=$('box'),panel=$('panel'),q=$('query');
+const apps=[
+['今日饮食','日常生活','meal log|饮食|吃|热量|餐|蛋白|减脂|体重|营养|饭|健身','一次提交三餐图文，少搬运、少重复描述，集中核对当天的记录。','核对三餐记录，确认哪些份量需要估算','原版读取本地资料、归档图片并调用模型，消耗对应额度。本页只用固定样例。','#ddf6ec','#15856a','三餐核对',['早餐','午餐','晚餐']],
+['投递笔记','求职就业','求职|面试|岗位|投递|找工作|招聘|实习','把岗位要求、申请状态和跟进日期放在一张表里。','从两条招聘文本生成两条待跟进记录','设想读取粘贴的岗位文本，提取信息需模型额度。','#e1edff','#306ae4','求职进度',['待投递','笔试中','待面试']],
+['论文阅读卡','学习科研','论文|文献|阅读|科研|期刊','从阅读摘录中整理研究问题、结论与出处。','从给定摘录中提取结论，并保留对应页码','设想读取用户选择的文献，提炼内容需模型额度。','#efeaff','#7853cc','阅读卡片',['研究问题','核心发现','来源页码']],
+['灵感收件箱','内容创作','灵感|选题|想法|素材|自媒体|创作','把零散想法归类，整理成下一篇内容的选题。','三条原话均被保留，并按两个主题分组','设想读取本次输入，自动分组需模型额度。','#fff0db','#cb6b28','选题分类',['日常观察','深度选题','待补材料']],
+['周报整理台','办公效率','周报|工作总结|工作记录|进度汇报|周总结','把本周的工作记录整理成进展、问题和计划。','从工作记录中分出已完成事项和下周计划','设想读取用户粘贴的工作记录，归纳需模型额度。','#dcf3fb','#1686ac','一周进展',['已完成','待跟进','下周计划']],
+['开销清单','日常生活','开销|记账|支出|花销|账单|花了多少|消费','输入一笔笔开销，按类别查看本月花费。','三笔支出正确归类，汇总与逐笔相加一致','设想由用户逐笔输入，在本地算账，无需调用模型。','#ffe6ec','#c24f70','月度支出',['交通','餐饮','其他']]
+];
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const b=(label,action,soft=false)=>'<button class="btn '+(soft?'soft':'')+'" onclick="'+action+'">'+label+'</button>';
+function modal(title,body){$('heading').textContent=title;panel.innerHTML=body;if(!box.open)box.showModal();box.scrollTop=0;box.querySelector('.close').focus()}
+box.addEventListener('click',e=>{if(e.target===box){const r=box.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close()}})
+function cover(a,i){
+const [,,,,,,bg,c,title,items]=a;
+return '<svg class="preview" aria-hidden="true" viewBox="0 0 350 164"><rect width="350" height="164" fill="'+bg+'"/><circle cx="292" cy="40" r="91" fill="'+c+'" opacity=".07"/><path d="M0 125 Q75 40 165 164H0" fill="'+c+'" opacity=".08"/><rect x="51" y="25" width="248" height="140" rx="15" fill="'+c+'" opacity=".09"/><rect x="56" y="20" width="238" height="150" rx="13" fill="white"/><g fill="'+c+'"><rect x="72" y="36" width="22" height="22" rx="7"/><path d="M77 47l4 4 8-9" fill="none" stroke="white" stroke-width="2.2"/><text x="102" y="52" font-weight="bold" font-size="14">'+title+'</text><circle cx="271" cy="47" r="3"/><circle cx="262" cy="47" r="3"/>'+
+(i%3===0?'<circle cx="117" cy="112" r="33" fill="none" stroke="'+bg+'" stroke-width="11"/><circle cx="117" cy="112" r="33" fill="none" stroke="'+c+'" stroke-width="11" stroke-dasharray="145 209" stroke-linecap="round" transform="rotate(-90 117 112)"/><text x="117" y="117" font-size="15" text-anchor="middle" font-weight="bold">'+(i===0?'今日':'2 / 3')+'</text>':'')+
+items.map((s,j)=>{let y=74+j*27,x=i%3===0?173:74;return '<rect x="'+x+'" y="'+y+'" width="'+(274-x)+'" height="21" rx="6" fill="'+bg+'" opacity=".75"/><text x="'+(x+9)+'" y="'+(y+15)+'" font-size="11">'+s+'</text>'+(i%3===2?'<rect x="147" y="'+(y+8)+'" width="'+(110-j*18)+'" height="5" rx="2" opacity=".45"/>':'<circle cx="262" cy="'+(y+11)+'" r="4" opacity="'+(i!==0&&j===1?.3:1)+'"/>')}).join('')+'</g></svg>'}
+const cats=['全部',...new Set(apps.map(a=>a[1]))];
+function show(ids,cat='全部',msg=''){
+$('tabs').innerHTML=cats.map((s,i)=>'<button aria-pressed="'+(s===cat)+'" onclick="filterCat('+i+')">'+s+'</button>').join('');
+$('match').innerHTML=msg;
+$('cards').innerHTML=ids.map(i=>{let a=apps[i];return '<button class="card" onclick="detail('+i+')">'+cover(a,i)+'<article><div class="row"><h3>'+a[0]+'</h3><span>↗</span></div><p>'+a[3]+'</p><div class="tag">'+a[1]+'　·　'+(i?'概念作品':'真实案例改编 · 模拟体验')+'</div></article></button>'}).join('')}
+function filterCat(k){q.value='';show(apps.map((_,i)=>i).filter(i=>!k||apps[i][1]===cats[k]),cats[k])}
+filterCat(0);
+const examples=['记录每天吃了什么','记录饮食，还要自动提醒喝水','把旅行照片排成明信片'];
+function ideas(){modal('描述你想解决的问题','<p>先找现成应用，再决定是否需要修改或新建。点一句示例试试。</p>'+examples.map((t,i)=>'<p>'+b(t,'box.close();q.value=examples['+i+'];search()',true)+'</p>').join('')+'<p class="hint">这里使用本地关键词模拟匹配，无法识别所有自然语言表达。</p>')}
+function search(){
+const t=q.value.trim().toLowerCase().replace(/\s+/g,' ');if(!t){filterCat(0);return}
+const ids=apps.map((a,i)=>[i,a[2].split('|').filter(w=>t.includes(w)).length+(t.includes(a[0])?10:0)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+const part=/提醒|同步|导出|分享|推送|抓取|还要|顺便|另外|自动|定时|推荐|打印|搭配|并且|加上|生成图/.test(t)||ids.length>1;
+let msg=ids.length?(part?'找到相关工具，部分需求仍需改造。':'找到可能合适的工具，打开卡片核对功能。'):'没有找到合适的轻应用，可以先整理制作需求。';
+show(ids,'','<p>'+msg+'</p><div class="actions">'+(ids.length?b('查看匹配','detail('+ids[0]+')'):'')+b(ids.length?'生成修改建议':'生成制作建议','suggest('+(ids[0]??-1)+')',true)+b('查看全部','filterCat(0)',true)+'</div>');$('apps').scrollIntoView()}
+$('finder').onsubmit=e=>{e.preventDefault();search()};q.oninput=()=>{if(!q.value)filterCat(0);else if($('match').textContent)show(apps.map((_,i)=>i),'')};
+function suggest(i){
+let a=apps[i],t=q.value.trim();
+let prompt=(a?'请在「'+a[0]+'」的独立副本上修改，保留已有的「'+a[4]+'」能力。先列出已有功能和待补功能。':'请帮我设计一个 MiniMax Code 轻应用，先做能跑通的一次操作。')+'\n我的需求是「'+t+'」。\n'+(/提醒/.test(t)?'请先确认提醒时间、频率与通知权限，提供暂停开关。\n':/明信片/.test(t)?'从两张示例图片开始，支持预览排版和导出，保留原图。\n':'请说明输入和预期结果，并提供一次可核对的测试。\n')+'先用示例数据演示，说明外部服务、费用和权限，确认后再写入文件。';
+modal(a?'改造已有应用':'从需求开始制作','<p>可编辑的提示词草稿。复制后可在自己的项目中继续，不会自动执行。</p><textarea id="promptText" rows="8" aria-label="提示词">'+esc(prompt)+'</textarea><div class="actions">'+b('复制提示词','copyText()')+b('返回','box.close()',true)+'</div><div id="note" role="status"></div>')}
+async function copyText(){let t=$('promptText');t.select();try{await navigator.clipboard.writeText(t.value);$('note').textContent='已复制'}catch{$('note').textContent='已选中，请用系统复制功能。'}}
+function detail(i){const a=apps[i];modal(a[0],'<p class="marks">'+a[1]+' · '+(i?'概念作品 · 暂未开放试用':'Meal Log · 真实工作流改编')+'</p><p>'+a[3]+'</p><div class="sheet"><b>'+(i?'预期用途':'体验目标')+'</b>'+a[4]+'</div><p>'+a[5]+'</p>'+(i?'':'<p class="hint">本人提出需求并验收，MiniMax Code 制作初版，Codex 协助调整与返修。原工具依赖私人项目，以下演示使用虚构记录。</p>')+'<div class="actions">'+(i?b('提需求建议','feedback('+i+')'):b('试用示例','meal(0)'))+b('关闭','box.close()',true)+'</div>')}
+function meal(n){modal('今日饮食 · 示例体验','<p class="hint">固定样例，无图片识别、模型调用或真实数据写入。</p><div class="sheet"><b>一次提交三餐</b>早餐：鸡蛋和玉米\n午餐：三人合餐，米饭和两个菜，没称重\n晚餐：鸡腿肉和蔬菜</div>'+(n?'<h3>已计入 '+(n===1?'2':'3')+' / 3 餐</h3><div class="sheet">早餐　已计入\n午餐　'+(n===1?'仅备注，缺少份量':'已计入 · 估算，三人均分＋米饭一碗')+'\n晚餐　已计入</div><p>'+(n===1?'请核对午餐。直接保存会低估全天摄入，是否接受示例估算？':'三餐均已入账。午餐保留估算标记，之后可用实际份量替换。')+'</p>':'<p>先登记，再对照上面的三餐核对当天记录。</p>')+'<div class="actions">'+b(['模拟批量登记','按示例估算补记','重新体验'][n],'meal('+(n+1)%3+')')+b('反馈模拟体验','feedback(0,'+n+')',true)+'</div>')}
+function feedback(i,step){
+  const concept=i!==0;
+  const type=concept?'概念建议':'模拟体验反馈';
+  const stage=concept?'仅展示设计，尚未开放试用。':['尚未登记','已查看登记结果','已完成示例补记'][step];
+  const choices=concept?['有这类需求','暂时用不上','还需要了解更多']:(step===2?['已走完模拟流程','需要帮助','操作受阻']:['需要帮助','操作受阻','暂未继续']);
+  const question=concept?'你想用它做什么？希望增加或调整什么功能？':'你做了什么？哪一步符合预期，哪里遇到了困难？';
+  modal(type+' · '+apps[i][0],'<form id="response"><div class="sheet">'+stage+'</div><p class="hint">仅供本地预览，不计入真实任务成功数。请勿填写私人信息。</p>'+
+    '<label for="state">'+(concept?'你有这类需求吗？':'示例体验如何？')+'</label><select required id="state"><option value="">请选择</option>'+
+    choices.map(t=>'<option>'+t+'</option>').join('')+'</select><label for="observation">'+question+'</label><textarea id="observation" required maxlength="500"></textarea>'+
+    '<div class="actions"><button class="btn">预览反馈</button><button type="button" class="btn soft" id="back">返回'+(concept?'作品详情':'示例')+'</button></div></form>');
+  $('back').onclick=()=>concept?detail(i):meal(step);
+  $('response').onsubmit=e=>{e.preventDefault();let t=$('observation').value.trim();if(!t)return $('observation').focus();preview(type,apps[i][0]+' · '+stage+'\n'+$('state').value+'\n'+t)}
+}
+function preview(type,t){let f=panel.querySelector('form');f.hidden=true;box.scrollTop=0;let d=document.createElement('div');d.innerHTML='<div class="sheet">'+esc(t)+'</div><p>这是本地预览，不会发送给主办方。关闭后不会保留这份表单。</p><div class="actions">'+b('返回编辑','this.parentNode.parentNode.previousElementSibling.hidden=false;this.parentNode.parentNode.remove();box.scrollTop=0',true)+b(type==='模拟体验反馈'?'完成模拟反馈':'完成模拟'+type,'done()')+'</div>';panel.appendChild(d)}
+function done(){modal('演示完成','<p>已走完模拟流程。没有上传、保存或参加真实活动。</p>'+b('继续探索','box.close();filterCat(0);cards.scrollIntoView()'))}
+function submitApp(){
+modal('提交轻应用 · 模拟','<form id="entry"><p class="hint">第 1–14 天，新老作品均可。仅用虚构信息演示，本页不保存登记记录或上传文件。</p><label for="mode">投稿方式</label><select id="mode"><option value="register">先登记，入围前补齐材料</option><option value="full">完整投稿</option></select><button type="button" class="link" id="fill">填入示例作品 ↙</button><label for="name">轻应用名称</label><input required maxlength="40" id="name"><label for="job">谁遇到了什么问题？</label><textarea required id="job" maxlength="240"></textarea><div id="later" class="sheet">登记后请在入围前补齐可分发版本、使用前后对照、安装说明、脱敏示例、验收标准、权限和费用。仅登记不能入围。</div><div id="fullEntry" hidden><label for="goal">其他人如何确认任务完成？</label><textarea required id="goal" maxlength="240"></textarea><label for="cost">权限和费用</label><input required maxlength="120" id="cost"><h3 style="margin-top:18px">投稿前自查</h3>'+['已准备可独立运行的可分发版本、使用前后对照、脱敏示例与安装说明','已移除密钥、私人路径和业务数据','已确认分享授权，列明版本、权限与费用'].map(s=>'<label class="check"><input type="checkbox" required> '+s+'</label>').join('')+'</div><div class="actions"><button id="checkEntry" class="btn">预览登记</button></div></form>');
+let fields=['name','job','goal','cost'].map($);
+const mode=$('mode');
+function setMode(){
+  const full=mode.value==='full';
+  $('fullEntry').hidden=!full;
+  $('later').hidden=full;
+  $('fullEntry').querySelectorAll('input,textarea').forEach(el=>{el.disabled=!full;el.required=full});
+  $('checkEntry').textContent=full?'检查并预览投稿':'预览登记';
+}
+mode.onchange=setMode;setMode();
+$('fill').onclick=()=>fields.forEach((f,i)=>f.value=['开销清单（虚构示例）','合租室友想核对本月的共同支出。','输入 3 笔示例支出 10、20、30 元，合计应为 60 元。','示例仅在本地运算，无外部服务。'][i]);
+$('entry').onsubmit=e=>{
+  e.preventDefault();
+  const active=fields.filter(f=>!f.disabled),missing=active.find(f=>!f.value.trim());
+  if(missing)return missing.focus();
+  const full=mode.value==='full';
+  preview(full?'投稿':'登记',active.map(f=>f.value.trim()).join('\n\n')+'\n\n'+(full?'自查完成，正式投稿仍需人工审核。':$('later').textContent))
+}}
+</script></html>
